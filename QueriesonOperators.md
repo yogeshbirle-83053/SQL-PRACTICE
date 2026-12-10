@@ -208,6 +208,22 @@ SELECT * FROM department;
 SELECT * FROM employee;
 
 
+## 1. Database and Table Creation
+
+### 1.1 Myntra Database
+
+```sql
+CREATE DATABASE IF NOT EXISTS myntra;
+USE myntra;
+
+CREATE TABLE product (
+    product_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    price DECIMAL(10,2)
+);
+```
+
+
 ## 1. SELECT, WHERE & Arithmetic Operations
 
 ### Q1. Display the product name and price increased by 10%.
