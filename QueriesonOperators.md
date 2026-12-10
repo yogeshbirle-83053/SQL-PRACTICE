@@ -26,7 +26,7 @@
 CREATE DATABASE IF NOT EXISTS myntra;
 USE myntra;
 
-CREATE TABLE user (
+CREATE TABLE `user` (
     user_id INT PRIMARY KEY AUTO_INCREMENT,
     firstName VARCHAR(50),
     lastName VARCHAR(50),
@@ -50,7 +50,7 @@ CREATE TABLE orders (
     order_date DATE,
     total_amount DECIMAL(10,2),
     status VARCHAR(30),
-    FOREIGN KEY (user_id) REFERENCES user(user_id)
+    FOREIGN KEY (user_id) REFERENCES `user`(user_id)
 );
 
 CREATE TABLE orderitem (
