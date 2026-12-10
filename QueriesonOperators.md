@@ -65,7 +65,6 @@ CREATE TABLE orderitem (
 
 
 
-
 ## 1. SELECT, WHERE & Arithmetic Operations
 
 ### Q1. Display the product name and price increased by 10%.
