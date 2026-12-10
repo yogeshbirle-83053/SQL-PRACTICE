@@ -21,16 +21,47 @@
 
 ### 1.1 Myntra Database
 
-```sql
+
+
 CREATE DATABASE IF NOT EXISTS myntra;
 USE myntra;
+
+CREATE TABLE user (
+    user_id INT PRIMARY KEY AUTO_INCREMENT,
+    firstName VARCHAR(50),
+    lastName VARCHAR(50),
+    email VARCHAR(100),
+    phone_number VARCHAR(15),
+    password VARCHAR(255)
+);
 
 CREATE TABLE product (
     product_id INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(100),
-    price DECIMAL(10,2)
+    description TEXT,
+    price DECIMAL(10,2),
+    category VARCHAR(50),
+    brand VARCHAR(50)
 );
-```
+
+CREATE TABLE orders (
+    order_id INT PRIMARY KEY AUTO_INCREMENT,
+    user_id INT,
+    order_date DATE,
+    total_amount DECIMAL(10,2),
+    status VARCHAR(30),
+    FOREIGN KEY (user_id) REFERENCES user(user_id)
+);
+
+CREATE TABLE orderitem (
+    order_item_id INT PRIMARY KEY AUTO_INCREMENT,
+    order_id INT,
+    product_id INT,
+    quantity INT,
+    price DECIMAL(10,2),
+    FOREIGN KEY (order_id) REFERENCES orders(order_id),
+    FOREIGN KEY (product_id) REFERENCES product(product_id)
+);
 
 
 
