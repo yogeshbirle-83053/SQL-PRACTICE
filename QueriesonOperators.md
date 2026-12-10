@@ -259,6 +259,71 @@ SELECT order_item_id,
 FROM orderitem
 WHERE quantity > 1;
 ```
+## SQL Practice Questions (30–36)
+
+### Question 30
+**Display the employee first name and annual salary of the employees whose salary is greater than 30000.**
+
+```sql
+USE company;
+
+SELECT e_fname, salary * 12 AS annual_sal
+FROM employee
+WHERE salary > 30000;
+```
+
+### Question 31
+**Display the employee ID, first name and the quarterly salary (salary multiplied by 3) of each employee.**
+
+```sql
+SELECT e_id, e_fname, salary * 3 AS quarterly_sal
+FROM employee;
+```
+
+### Question 32
+**Display the details of the employees whose department ID is 21 or 22 using the IN operator.**
+
+```sql
+SELECT *
+FROM employee
+WHERE d_id IN (21, 22);
+```
+
+### Question 33
+**Display the employee first name and the new salary after a hike of 10%, with the column name “new salary”.**
+
+```sql
+SELECT e_fname, salary * 1.10 AS `new salary`
+FROM employee;
+```
+
+### Question 34
+**Display the first name and salary of the employees whose salary is not between 20000 and 50000.**
+
+```sql
+SELECT e_fname, salary
+FROM employee
+WHERE salary NOT BETWEEN 20000 AND 50000;
+```
+
+### Question 35
+**Display the details of the employees whose commission_pct is greater than 1.**
+
+```sql
+SELECT *
+FROM employee
+WHERE commission_pct > 1;
+```
+
+### Question 36
+**Display the department ID and department name of the departments whose department ID is greater than 22.**
+
+```sql
+SELECT d_id, d_name
+FROM department
+WHERE d_id > 22;
+```
+
 
 ---
 
