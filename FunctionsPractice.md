@@ -1,4 +1,5 @@
 
+```sql
 -- ==========================================
 -- MYSQL FUNCTIONS PRACTICE
 -- ==========================================
@@ -412,3 +413,5 @@ SELECT
         ORDER BY price DESC
     ) AS product_row
 FROM product;
+
+```
